@@ -14,6 +14,7 @@ independent validation are ongoing.\
 support) · GitHub · Generative AI
 
 ------------------------------------------------------------------------
+![Executive Overview](Screenshots/Executive_Overview.png)
 
 ## Table of Contents
 
